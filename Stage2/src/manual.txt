@@ -1,0 +1,15 @@
+clr: This command clears all of the text and previous information on the shell and returns a blank slate.
+
+dir:This command prints out all the files that are currently in your directory. It also supplies additonal information such
+as the user permsissions and the date and time it was created.
+
+environ:This command lists all of the environment variables into strings.
+
+echo: This command prints out the argument supplied by the user onto the next line.Nothing will be printed if theres no argument given.
+
+help: This command provides information about the internal command.
+
+pause: This command  pauses all operations of the shell until 'Enter' is pressed.No other arguments about from enter and ctrl z can be pased while in this state
+
+quit : This command exits the shell.
+

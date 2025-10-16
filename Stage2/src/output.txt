@@ -1,0 +1,139 @@
+
+
+
+
+  PID TTY          TIME CMD
+    1 ?        00:00:05 systemd
+    2 ?        00:00:00 init-systemd(Ub
+    6 ?        00:00:00 init
+   51 ?        00:00:03 systemd-journal
+   93 ?        00:00:04 systemd-udevd
+  144 ?        00:00:00 cron
+  152 ?        00:00:00 systemd-logind
+  156 ?        00:00:01 wsl-pro-service
+  168 ?        00:00:00 agetty
+  189 ?        00:00:00 unattended-upgr
+  351 ?        00:00:00 Relay(352)
+  489 ?        00:00:00 SessionLeader
+  491 ?        00:00:00 Relay(497)
+  519 ?        00:00:00 systemd
+  520 ?        00:00:00 (sd-pam)
+  815 ?        00:00:00 SessionLeader
+  816 ?        00:00:01 Relay(817)
+ 1073 ?        00:00:03 snapfuse
+ 1131 ?        00:00:07 snapd
+ 1284 ?        00:00:00 bash
+ 1285 ?        00:00:00 ps
+ 1363 ?        00:00:00 snapfuse
+ 1514 ?        00:00:00 snapfuse
+ 1545 ?        00:00:00 dbus-daemon
+ 1555 ?        00:00:44 sublime_text
+ 1561 ?        00:00:00 at-spi-bus-laun
+ 1568 ?        00:00:00 dbus-daemon
+ 1573 ?        00:00:00 crash_handler
+ 1585 ?        00:00:00 at-spi2-registr
+ 1605 ?        00:00:01 plugin_host-3.3
+ 1608 ?        00:00:02 plugin_host-3.8
+ 3791 ?        05:36:24 customshell
+ 3796 ?        00:00:00 env
+ 3805 ?        00:00:03 Relay(3813)
+ 4140 ?        05:12:06 customshell
+ 4142 ?        00:00:01 Relay(4148)
+ 4226 ?        05:10:53 customshell
+ 4228 ?        00:00:00 Relay(4232)
+ 4286 ?        05:22:02 customshell
+ 4287 ?        00:00:00 ls
+ 4297 ?        00:00:00 Relay(4303)
+ 4402 ?        05:05:43 customshell
+ 4870 ?        00:00:01 Relay(4872)
+ 5201 ?        04:17:02 customshell
+ 5203 ?        00:00:00 ls
+ 5205 ?        04:17:36 customshell
+ 5207 ?        00:00:00 ls
+ 5208 ?        00:00:00 ls
+16752 ?        00:00:01 Relay(16759)
+16991 ?        03:42:44 customshell
+17222 ?        03:39:06 customshell
+17250 ?        03:37:33 customshell
+17251 ?        03:37:38 customshell
+17257 ?        00:00:00 Relay(17263)
+17331 ?        03:30:38 customshell
+17332 ?        03:29:59 customshell
+17333 ?        03:30:17 customshell
+17334 ?        03:29:47 customshell
+17335 ?        03:30:21 customshell
+107987 ?       03:25:44 customshell
+108910 ?       02:07:24 customshell
+108968 ?       02:05:39 customshell
+109013 ?       02:05:22 customshell
+109065 ?       02:04:17 customshell
+109615 ?       00:00:00 SessionLeader
+109616 ?       00:00:00 Relay(109617)
+asedfawesfqawg4r
+  PID TTY          TIME CMD
+    1 ?        00:00:05 systemd
+    2 ?        00:00:00 init-systemd(Ub
+    6 ?        00:00:00 init
+   51 ?        00:00:03 systemd-journal
+   93 ?        00:00:04 systemd-udevd
+  144 ?        00:00:00 cron
+  152 ?        00:00:00 systemd-logind
+  156 ?        00:00:01 wsl-pro-service
+  168 ?        00:00:00 agetty
+  189 ?        00:00:00 unattended-upgr
+  351 ?        00:00:00 Relay(352)
+  489 ?        00:00:00 SessionLeader
+  491 ?        00:00:00 Relay(497)
+  519 ?        00:00:00 systemd
+  520 ?        00:00:00 (sd-pam)
+  815 ?        00:00:00 SessionLeader
+  816 ?        00:00:01 Relay(817)
+ 1073 ?        00:00:03 snapfuse
+ 1131 ?        00:00:07 snapd
+ 1303 ?        00:00:00 bash
+ 1304 ?        00:00:00 ps
+ 1363 ?        00:00:00 snapfuse
+ 1514 ?        00:00:00 snapfuse
+ 1545 ?        00:00:00 dbus-daemon
+ 1555 ?        00:00:44 sublime_text
+ 1561 ?        00:00:00 at-spi-bus-laun
+ 1568 ?        00:00:00 dbus-daemon
+ 1573 ?        00:00:00 crash_handler
+ 1585 ?        00:00:00 at-spi2-registr
+ 1605 ?        00:00:01 plugin_host-3.3
+ 1608 ?        00:00:02 plugin_host-3.8
+ 3791 ?        05:37:05 customshell
+ 3796 ?        00:00:00 env
+ 3805 ?        00:00:03 Relay(3813)
+ 4140 ?        05:12:45 customshell
+ 4142 ?        00:00:01 Relay(4148)
+ 4226 ?        05:11:32 customshell
+ 4228 ?        00:00:00 Relay(4232)
+ 4286 ?        05:22:41 customshell
+ 4287 ?        00:00:00 ls
+ 4297 ?        00:00:00 Relay(4303)
+ 4402 ?        05:06:23 customshell
+ 4870 ?        00:00:01 Relay(4872)
+ 5201 ?        04:17:40 customshell
+ 5203 ?        00:00:00 ls
+ 5205 ?        04:18:17 customshell
+ 5207 ?        00:00:00 ls
+ 5208 ?        00:00:00 ls
+16752 ?        00:00:01 Relay(16759)
+16991 ?        03:43:24 customshell
+17222 ?        03:39:45 customshell
+17250 ?        03:38:13 customshell
+17251 ?        03:38:17 customshell
+17257 ?        00:00:00 Relay(17263)
+17331 ?        03:31:18 customshell
+17332 ?        03:30:39 customshell
+17333 ?        03:30:56 customshell
+17334 ?        03:30:26 customshell
+17335 ?        03:31:00 customshell
+107987 ?       03:26:25 customshell
+108910 ?       02:08:03 customshell
+108968 ?       02:06:20 customshell
+109013 ?       02:06:03 customshell
+109065 ?       02:04:56 customshell
+109615 ?       00:00:00 SessionLeader
+109616 ?       00:00:00 Relay(109617)

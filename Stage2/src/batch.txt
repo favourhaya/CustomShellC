@@ -1,0 +1,13 @@
+total 72
+-rw-r--r-- 1 root root     0 Mar 23 15:18 batch.txt
+-rwxr-xr-x 1 root root 21424 Mar 23 15:15 customshell
+-rw-r--r-- 1 root root  6206 Mar 23 15:15 customshell.c
+-rw-r--r-- 1 root root  3803 Mar 23 14:25 customshell.c.save
+-rw-r--r-- 1 root root   634 Mar 23 14:25 customshell.h
+-rw-r--r-- 1 root root    75 Mar 23 14:25 idk.txt
+-rw-r--r-- 1 root root     6 Mar 23 14:25 input.txt
+-rw-r--r-- 1 root root   339 Mar 23 14:25 makefile
+-rw-r--r-- 1 root root   676 Mar 23 14:25 ouput.txt
+-rw-r--r-- 1 root root    89 Mar 23 14:52 output.txt
+-rw-r--r-- 1 root root  6044 Mar 23 15:14 utility.c
+-rw-r--r-- 1 root root  3608 Mar 23 14:25 utility.c 

@@ -1,0 +1,12 @@
+total 64
+-rwxr-xr-x 1 yahayaf2 student 22088 Mar 20 21:11 customshell
+-rw-r--r-- 1 yahayaf2 student  5119 Mar 20 17:07 customshell.c
+-rw-r--r-- 1 yahayaf2 student  3803 Mar 19 02:30 customshell.c.save
+-rw-r--r-- 1 yahayaf2 student   634 Mar 20 13:13 customshell.h
+-rw-r--r-- 1 yahayaf2 student    75 Mar 20 14:49 idk.txt
+-rw-r--r-- 1 yahayaf2 student     6 Mar 20 15:15 input.txt
+-rw-r--r-- 1 yahayaf2 student   339 Mar 18 10:45 makefile
+-rw-r--r-- 1 yahayaf2 student     0 Mar 20 21:12 ouput.txt
+-rw-r--r-- 1 yahayaf2 student     0 Mar 20 21:12 output.txt
+-rw-r--r-- 1 yahayaf2 student  4620 Mar 20 21:11 utility.c
+-rw-r--r-- 1 yahayaf2 student  3608 Mar 18 10:48 utility.c 
